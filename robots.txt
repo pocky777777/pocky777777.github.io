@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pocky777777.github.io/earnings-calendar/sitemap.xml
+Sitemap: https://hitokuchi-kessan.com/sitemap.xml
